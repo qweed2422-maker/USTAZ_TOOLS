@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+ustaz_tools.db
+settings.json
